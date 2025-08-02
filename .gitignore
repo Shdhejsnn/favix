@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+.env
+dist/
+build/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# others
+*.DS_Store
+*.sqlite3
